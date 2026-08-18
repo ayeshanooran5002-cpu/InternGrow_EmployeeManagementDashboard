@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Add Employee</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <div class="app-shell">
+
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">HR Manager</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="employees.html">Employees</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+       <button class="hamburger-btn" id="hamburgerBtn">☰</button>
+      <h1>Add Employee</h1>
+
+      <div class="panel" style="max-width:500px; margin-top:20px;">
+        <form id="addForm">
+
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" />
+            <div class="field-error" id="nameError"></div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" />
+            <div class="field-error" id="emailError"></div>
+          </div>
+
+          <div class="field">
+            <label for="role">Job title</label>
+            <input type="text" id="role" />
+          </div>
+
+          <div class="field">
+            <label for="department">Department</label>
+            <select id="department"></select>
+          </div>
+
+          <div class="field">
+            <label for="status">Status</label>
+            <select id="status">
+              <option value="Active">Active</option>
+              <option value="Inactive">Inactive</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-primary">Add employee</button>
+        </form>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/add-employee.js"></script>
+</body>
+</html>

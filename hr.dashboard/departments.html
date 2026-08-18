@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Departments</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <div class="app-shell">
+
+<aside class="sidebar" id="sidebar"></aside>
+      <div class="sidebar-brand">HR Manager</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="employees.html">Employees</a>
+        <a href="departments.html">Departments</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <button class="hamburger-btn" id="hamburgerBtn">☰</button>
+      <h1>Departments</h1>
+
+      <div class="panel" style="margin-top:20px;">
+        <h2 style="font-size:16px; margin-bottom:14px;">Add a department</h2>
+        <form id="addDeptForm" style="display:flex; gap:12px; flex-wrap:wrap; align-items:flex-end;">
+          <div class="field" style="flex:1; min-width:160px; margin-bottom:0;">
+            <label for="deptName">Name</label>
+            <input type="text" id="deptName" placeholder="e.g. Finance" />
+          </div>
+          <div class="field" style="flex:1; min-width:160px; margin-bottom:0;">
+            <label for="deptDescription">Description</label>
+            <input type="text" id="deptDescription" placeholder="What this team does" />
+          </div>
+          <button type="submit" class="btn-primary">Add</button>
+        </form>
+        <div class="field-error" id="deptNameError"></div>
+      </div>
+
+      <div id="deptGrid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); 
+           gap:16px; margin-top:20px;">
+        <!-- filled in by departments.js -->
+      </div>
+    </main>
+
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/departments.js"></script>
+</body>
+</html>

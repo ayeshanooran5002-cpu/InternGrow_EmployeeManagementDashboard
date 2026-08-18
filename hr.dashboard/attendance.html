@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Attendance</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <div class="app-shell">
+<aside class="sidebar" id="sidebar"></aside>
+      <div class="sidebar-brand">HR Manager</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="employees.html">Employees</a>
+        <a href="departments.html">Departments</a>
+        <a href="attendance.html">Attendance</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+         <button class="hamburger-btn" id="hamburgerBtn">☰</button>
+      <h1>Attendance Summary</h1>
+
+      <div class="panel" style="margin-top:20px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Employee</th>
+              <th>Present</th>
+              <th>Absent</th>
+              <th>Leave</th>
+              <th>Attendance</th>
+            </tr>
+          </thead>
+          <tbody id="attendanceTableBody"></tbody>
+        </table>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/attendance.js"></script>
+</body>
+</html>

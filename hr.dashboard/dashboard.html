@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <div class="app-shell">
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">HR Manager</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="employees.html">Employees</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+       <button class="hamburger-btn" id="hamburgerBtn">☰</button>
+      <h1>Dashboard Overview</h1>
+      <div id="statGrid">
+        <div style="display:grid; grid-template-columns:1.3fr 1fr; gap:20px; margin-top:24px;">
+  <div class="panel">
+    <h2 style="font-size:16px; margin-bottom:16px;">Employees per Department</h2>
+    <canvas id="deptChart" height="220"></canvas>
+  </div>
+  <div class="panel">
+    <h2 style="font-size:16px; margin-bottom:16px;">Attendance Overview</h2>
+    <canvas id="attendanceChart" height="220"></canvas>
+  </div>
+</div>
+        <!-- stat cards will be added here later by JavaScript -->
+      </div>
+    </main>
+
+  </div>
+<script src="js/storage.js"></script>
+<script src="js/sidebar.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Employees</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <div class="app-shell">
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">HR Manager</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="employees.html">Employees</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+       <button class="hamburger-btn" id="hamburgerBtn">☰</button>
+      <div style="display:flex; align-items:center; justify-content:space-between;">
+  <h1>Employees</h1>
+  <a href="add-employee.html" class="btn-primary" style="text-decoration:none;">+ Add Employee</a>
+</div>
+
+      <div class="panel">
+  <input type="text" id="searchInput" placeholder="Search by name or email…" 
+         style="padding:9px 12px; border:1px solid var(--border); border-radius:8px; 
+                background:#F0F2F9; font-size:13.5px; margin-bottom:16px; width:100%; max-width:280px;" />
+<select id="departmentFilter" style="padding:9px 12px; border:1px solid var(--border); 
+            border-radius:8px; background:#F0F2F9;">
+      <option value="">All departments</option>
+    </select>
+<button type="button" class="btn-secondary" id="exportBtn">⬇ Export CSV</button>
+    <select id="statusFilter" style="padding:9px 12px; border:1px solid var(--border); 
+            border-radius:8px; background:#F0F2F9;">
+      <option value="">All statuses</option>
+      <option value="Active">Active</option>
+      <option value="Inactive">Inactive</option>
+    </select>
+  </div>
+       <table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Department</th>
+      <th>Role</th>
+      <th>Status</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody id="employeeTableBody">
+    <!-- rows added by employees.js -->
+  </tbody>
+</table>
+  <div style="display:flex; align-items:center; justify-content:space-between; margin-top:16px; font-size:13px; color:var(--text-dim);">
+    <span id="paginationSummary"></span>
+    <div id="paginationButtons" style="display:flex; gap:6px;"></div>
+  </div>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/csv-export.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/employees.js"></script>
+
+</body>
+</html>
